@@ -1,0 +1,75 @@
+# Gemma 3 VLM 통합 환경
+# requirements.txt, requirements_qlora.txt, requirements_deepspeed.txt 통합
+# 파인튜닝, QLoRA, DeepSpeed 분산 훈련/추론 모두 지원
+
+# PyTorch (CUDA 지원)
+torch>=2.4.0
+torchvision
+tensorboard>=2.14.0
+
+# HuggingFace 라이브러리 (최신 Gemma 지원)
+transformers>=4.51.3
+tokenizers>=0.19.0
+datasets==3.3.2
+accelerate==1.4.0
+evaluate==0.4.3
+
+# PEFT & QLoRA
+peft==0.14.0
+bitsandbytes==0.45.3
+
+# TRL (SFTTrainer)
+trl==0.15.2
+
+# DeepSpeed (분산 훈련/추론)
+deepspeed>=0.14.0
+
+# 이미지 처리
+pillow==11.1.0
+opencv-python>=4.8.0
+
+# 기타 필수 패키지
+protobuf
+sentencepiece
+safetensors
+
+# 분산 처리
+mpi4py
+
+# 성능 향상 (옵셔널)
+# flash-attn>=2.0.0  # Ampere 이상 GPU에서만 사용
+
+# 유틸리티
+tqdm>=4.64.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib
+seaborn
+psutil
+
+# JSON 및 데이터 처리
+jsonlines>=4.0.0
+
+# 로깅 및 모니터링
+wandb>=0.16.0
+
+# 개발 도구
+jupyter
+ipywidgets
+
+# 추가 유틸리티
+pathlib>=1.0.1
+argparse>=1.4.0
+
+# GPU 모니터링 (선택사항)
+nvidia-ml-py3>=7.352.0
+gpustat>=1.1.1
+knockknock
+
+# 시스템 라이브러리 (Ubuntu/Debian)
+# 다음 명령어로 설치:
+# sudo apt-get update && sudo apt-get install -y \
+#   libaio-dev \
+#   build-essential \
+#   ninja-build 
