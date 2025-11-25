@@ -23,7 +23,7 @@ def encode_image_to_base64(image_path):
     with open(image_path, "rb") as image_file:
         return base64.b64encode(image_file.read()).decode('utf-8')
 
-@discord_sender(webhook_url="https://discord.com/api/webhooks/1397135586187415563/5ceEVxHFL4SJWzGOJephRA-ouONo4uVIfJok-2417x_PZ_9SAfPleeHN_Ank2_G6Ap44")
+@discord_sender(webhook_url=None)
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("-q","--question",required=True,
